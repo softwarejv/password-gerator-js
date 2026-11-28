@@ -5,8 +5,13 @@ export default function carregarTestador() {
         <h5 class="card-title text-white fw-bold">
           PassW tester
         </h5>
-        <div class="my-3">
+        <div class="my-3 d-flex justify-content-end align-items-center">
           <input type="text" class="form-control" aria-label="Text input with segmented dropdown button" placeholder="Senha" id="senha">
+            <div class="position-absolute">
+                <button class="bg-transparent border-0 text-white">
+                    <i class="bi bi-eye"></i>
+                </button>
+            </div>
         </div>
       </div>
         <div class="forca-senha">

@@ -9,9 +9,14 @@ input, input::placeholder {
     color: white !important ;
 }
 
+
 .barra {
     height: 10px;
     flex: 1;
     border-radius: 10px;
     background-color: #344054;
+}
+
+div.card button{
+    margin-right: 10px;
 }
