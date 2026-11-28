@@ -51,7 +51,7 @@ function carregarCSS() {
 
     css.id = "cssPagina";
     css.rel = "stylesheet";
-    css.href = "../style/testador/testador.css";
+    css.href = "../../src/css/testador/testador.css";
 
     document.head.appendChild(css);
 

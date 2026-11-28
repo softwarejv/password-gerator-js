@@ -56,7 +56,7 @@ function carregarCSS() {
 
     css.id = "cssPagina";
     css.rel = "stylesheet";
-    css.href = "../style/gerador/gerador.css";
+    css.href = "../../src/css/gerador/gerador.css";
 
     document.head.appendChild(css);
 
