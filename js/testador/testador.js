@@ -6,10 +6,10 @@ export default function carregarTestador() {
           PassW tester
         </h5>
         <div class="my-3 d-flex justify-content-end align-items-center">
-          <input type="text" class="form-control" aria-label="Text input with segmented dropdown button" placeholder="Senha" id="senha">
+          <input type="password" class="form-control" aria-label="Text input with segmented dropdown button" placeholder="Senha" id="senha">
             <div class="position-absolute">
-                <button class="bg-transparent border-0 text-white">
-                    <i class="bi bi-eye"></i>
+                <button class="bg-transparent border-0 text-white" id="mostrarSenha">
+                    
                 </button>
             </div>
         </div>
@@ -35,6 +35,7 @@ export default function carregarTestador() {
     carregarCSS();
 
     analisarSenha();
+    mostrarSenha()
 }
 
 function limparCSS() {
@@ -97,3 +98,27 @@ function atualizarForca(pontuacao) {
 
     nivel.textContent = niveis[pontuacao - 1] || "Não avaliada";
 }
+
+function mostrarSenha() {
+    // pega o botao de mostrar a senha
+    const botao = document.getElementById("mostrarSenha")
+    const input = document.getElementById("senha")
+
+    //cria o icone do bootstrap
+    const icone = document.createElement("i")
+    icone.classList.add("bi", "bi-eye")
+
+    //adiciona o icone como filho do elemento botao
+    botao.appendChild(icone)
+
+    botao.addEventListener("click", () => {
+        if (input.type == "password") {
+            input.type = "text"
+            icone.classList.replace("bi-eye", "bi-eye-slash")
+        } else {
+            input.type = "password"
+            icone.classList.replace("bi-eye-slash", "bi-eye")
+        }
+    })
+}
+
