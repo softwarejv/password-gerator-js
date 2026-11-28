@@ -9,7 +9,7 @@ export default function carregarTestador() {
           <input type="password" class="form-control" aria-label="Text input with segmented dropdown button" placeholder="Senha" id="senha">
             <div class="position-absolute">
                 <button class="bg-transparent border-0 text-white" id="mostrarSenha">
-                    
+                    <i class="bi bi-eye" id="i-mostrar-senha"></i>
                 </button>
             </div>
         </div>
@@ -103,13 +103,7 @@ function mostrarSenha() {
     // pega o botao de mostrar a senha
     const botao = document.getElementById("mostrarSenha")
     const input = document.getElementById("senha")
-
-    //cria o icone do bootstrap
-    const icone = document.createElement("i")
-    icone.classList.add("bi", "bi-eye")
-
-    //adiciona o icone como filho do elemento botao
-    botao.appendChild(icone)
+    let icone = document.getElementById("i-mostrar-senha")
 
     botao.addEventListener("click", () => {
         if (input.type == "password") {
